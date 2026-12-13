@@ -7,3 +7,6 @@ results/
 *.exe~
 *.test
 *.out
+
+# 本地测试样例，不入库
+testdata/
