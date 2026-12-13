@@ -1,0 +1,9 @@
+# 真实配置不入库
+.env
+
+# 结果文件与构建产物
+results/
+*.exe
+*.exe~
+*.test
+*.out
